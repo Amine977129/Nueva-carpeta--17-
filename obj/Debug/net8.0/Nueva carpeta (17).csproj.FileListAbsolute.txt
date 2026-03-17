@@ -1,0 +1,14 @@
+D:\Users\Alum\Desktop\Nueva carpeta (17)\bin\Debug\net8.0\Nueva carpeta (17).exe
+D:\Users\Alum\Desktop\Nueva carpeta (17)\bin\Debug\net8.0\Nueva carpeta (17).deps.json
+D:\Users\Alum\Desktop\Nueva carpeta (17)\bin\Debug\net8.0\Nueva carpeta (17).runtimeconfig.json
+D:\Users\Alum\Desktop\Nueva carpeta (17)\bin\Debug\net8.0\Nueva carpeta (17).dll
+D:\Users\Alum\Desktop\Nueva carpeta (17)\bin\Debug\net8.0\Nueva carpeta (17).pdb
+D:\Users\Alum\Desktop\Nueva carpeta (17)\obj\Debug\net8.0\Nueva carpeta (17).GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Alum\Desktop\Nueva carpeta (17)\obj\Debug\net8.0\Nueva carpeta (17).AssemblyInfoInputs.cache
+D:\Users\Alum\Desktop\Nueva carpeta (17)\obj\Debug\net8.0\Nueva carpeta (17).AssemblyInfo.cs
+D:\Users\Alum\Desktop\Nueva carpeta (17)\obj\Debug\net8.0\Nueva carpeta (17).csproj.CoreCompileInputs.cache
+D:\Users\Alum\Desktop\Nueva carpeta (17)\obj\Debug\net8.0\Nueva carpeta (17).dll
+D:\Users\Alum\Desktop\Nueva carpeta (17)\obj\Debug\net8.0\refint\Nueva carpeta (17).dll
+D:\Users\Alum\Desktop\Nueva carpeta (17)\obj\Debug\net8.0\Nueva carpeta (17).pdb
+D:\Users\Alum\Desktop\Nueva carpeta (17)\obj\Debug\net8.0\Nueva carpeta (17).genruntimeconfig.cache
+D:\Users\Alum\Desktop\Nueva carpeta (17)\obj\Debug\net8.0\ref\Nueva carpeta (17).dll
